@@ -8,6 +8,11 @@
 !/data/
 !/img/
 !/docs/
+!/informes/
+
+# En informes/ solo se publica el informe ya armado; su plantilla y su script se quedan en la computadora
+/informes/*
+!/informes/index.html
 
 # En data/ solo van los ocho registros que lee el tablero y su guía
 /data/*
