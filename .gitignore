@@ -1,0 +1,28 @@
+# Solo se publica lo que necesita el tablero. Todo lo demás de la carpeta se queda en la computadora.
+/*
+!/.gitignore
+!/.gitattributes
+!/.nojekyll
+!/index.html
+!/README.md
+!/data/
+!/img/
+!/docs/
+
+# En data/ solo van los ocho registros que lee el tablero y su guía
+/data/*
+!/data/LEEME.md
+!/data/ORG_registro_maestro_proyectos.xlsx
+!/data/L1-FOR_registro-actividades-formativas.xlsx
+!/data/L3-EMB_registro-actividades-red.xlsx
+!/data/L4A-PIA_registro-pap.xlsx
+!/data/L5D-PUB_registro-publicaciones.xlsx
+!/data/L5E-DIV_registro-divulgacion.xlsx
+!/data/L7-OPT_registro-pilotos.xlsx
+!/data/ORG_registro-productos.xlsx
+
+# Archivos temporales de Excel y de sistema
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,2 @@
+# Los archivos de Excel son binarios: Git no debe tocar su contenido
+*.xlsx binary
